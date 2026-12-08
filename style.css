@@ -491,6 +491,25 @@ a {
     font-size: 24px;
     line-height: 1.5;
 }
+.section-intro {
+    max-width: 800px;
+    margin: 0 auto 140px;
+    text-align: center;
+}
+
+.section-intro h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.15;
+    margin-bottom: 40px;
+}
+
+.section-intro p {
+    font-size: 17px;
+    line-height: 2;
+    color: var(--secondary);
+}
 
 
 
